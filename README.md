@@ -2,6 +2,10 @@
 
 A lightweight and stable application for sending notifications from Home Assistant to Android / Android TV devices via the MQTT protocol.
 
+## Screenshot
+<img width="1920" height="1080" alt="Screenshot_20261226134226" src="https://github.com/user-attachments/assets/6680baed-ee08-4b73-93b3-92a711c80ef6" />
+
+
 ## Features
 - **Lightweight & Stable:** Runs as a Foreground Service with automatic MQTT reconnection.
 - **Auto-Start on Boot:** Automatically starts in the background when the TV/Box restarts.
